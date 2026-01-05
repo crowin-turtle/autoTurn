@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: autoTurn
+## Notes: Auto turn-in for repeatable quests (E'kos, BlastedLand buffs)
+## Author: Crowin
+## Version: 0.1.1
+## SavedVariablesPerCharacter: AutoTurnDB
+
+autoTurn.lua
